@@ -1,5 +1,5 @@
 # Core
-Django==5.2.15
+Django==5.2.16
 psycopg[binary]==3.2.4
 dj-database-url==2.3.0
 
